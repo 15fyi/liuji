@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f0e8" />
+    <meta name="description" content="本地四六级单词复习：卡片翻面、三档自评、当天重复与按日排期。" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>词研 · 四六级单词复习</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+      <span class="grid-lines"></span>
+    </div>
+
+    <div id="app" class="app">
+      <header class="topbar">
+        <a class="brand" href="#" data-nav="home" aria-label="回到今日">
+          <span class="brand-mark">词</span>
+          <span class="brand-text">词研 <small>CET 4 · 6</small></span>
+        </a>
+        <nav class="nav" aria-label="主导航">
+          <button type="button" data-nav="home" data-nav-key="home">今日</button>
+          <button type="button" data-nav="calendar" data-nav-key="calendar">日历</button>
+          <button type="button" data-nav="import" data-nav-key="import">词库</button>
+          <button type="button" data-nav="settings" data-nav-key="settings">设置</button>
+        </nav>
+      </header>
+
+      <main id="view" class="view" aria-live="polite">
+        <div class="loading">
+          <span class="spinner" aria-hidden="true"></span>
+          <p>正在打开今天的词…</p>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>本地运行 · 数据只保存在这台电脑</span>
+        <span class="footer-dot">·</span>
+        <span>词库 KyleBing（BSD-3-Clause） · 真题词频 wangjiuyi543-ui（MIT）</span>
+      </footer>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

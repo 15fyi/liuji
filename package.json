@@ -1,0 +1,18 @@
+{
+  "name": "cet-vocab-review",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "description": "四六级单词卡片复习工具：电脑本地版 + Android 离线 PWA（每日总词量、动态队列、真题词频、日历记录）。",
+  "scripts": {
+    "start": "node server.mjs",
+    "import": "node scripts/import-vocab.mjs",
+    "frequency": "node scripts/build-frequency.mjs",
+    "build:pwa": "node scripts/build-pwa.mjs",
+    "pwa": "node scripts/build-pwa.mjs && node scripts/serve-pwa.mjs --port 8795 --base /cet-vocab/",
+    "test": "node tests/scheduler.test.mjs && node tests/importer.test.mjs && node tests/enrich.test.mjs && node tests/api.test.mjs && node tests/pwa.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
